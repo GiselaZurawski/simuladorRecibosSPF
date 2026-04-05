@@ -1,0 +1,216 @@
+*{
+	font-family: 'Sen', sans-serif;
+	font-weight: 100;
+}
+
+
+.recibo{
+	display: block;
+	width: 70%;
+	height: 80%; /*15%*/
+}
+
+.recibo-logo{
+	display: block;
+	background: #5F81AB;
+	width: 100%;
+	height: 8rem; /*60% */
+}
+
+img{
+	object-fit: cover;
+	width: 80%;
+	height:70% ;
+}
+
+.recibo-titulo{
+	height: 1.8rem; /*30px*/
+	text-align: center;
+	font-size: 1.5rem;
+	padding: 10px;
+	color: #ffffff;
+	background-color: #3B5677;
+}
+
+.recibo-periodo{
+	display: inline-block;
+	width: 100%;
+	height: 2.7rem;
+	align-content: center;
+	background-color: #7ba;
+}
+
+.recibo-periodo span{
+	margin-left: 35%;
+}
+
+.recibo-periodo__titulo{
+	display: inline-block;
+	margin: 5px;
+	margin-left: 40%;
+
+}
+.recibo-periodo__lista{
+	display: inline-block;
+}
+
+.recibo-datos__condicion{
+	display: inline-block;
+	margin: 4px;
+	margin-bottom: 2px;
+}
+
+.recibo-datos__grado{
+	display: block;
+	margin: 4px;
+}
+
+.recibo-datos__grado span{
+	margin-right: 1.6rem;
+}
+
+.recibo-datos__porcentajes{
+	display: inline-block;
+	margin: 5px;
+}
+
+.recibo-datos__porcentajes input[type="text"]{
+	width: 40px;
+	border-style: solid;
+	border-color: darkgrey;
+}
+
+input{
+	margin-right: 30px;
+}
+
+.recibo-haberes__titulo{
+	height: 20px;
+	width: 100%;
+	text-align: center;
+	background-color: #000;
+	color: #fff;
+	margin-top: 10px;
+}
+
+.sp-periodo{
+	text-align: center;
+	width: 100%;
+	height: 1.2rem;
+	margin: 0;
+}
+
+.col-chks{
+	width: 15%;
+}
+
+.col-conceptos{
+	width: 60%;
+}
+
+.col-importes{
+	width: 25%;
+	text-align: right;
+	padding-right: 1rem;
+}
+
+.haberes{
+	width: 100%;
+}
+
+.fin-reci{
+	width: 100%;
+}
+
+.reci-leyenda-fin{
+	width: 75%;
+	background-color: #000;
+	color: #fff;
+}
+
+.reci-importe-fin{
+	width: 25%;
+	background-color: #000;
+	color: #fff;
+}
+
+.col-importes-totales{
+	width: 25%;
+	background-color: #000;
+	color: #fff;
+	text-align: right;
+	padding-right: 1rem;
+}
+
+input[type="text"]{
+	border-style: none;
+}
+
+#antig{
+	width: 2rem;;
+}
+
+#sel-grado{
+	padding: 0.5rem;
+}
+
+#autor{
+	font-size: 0.8rem;
+	margin: 0 40%;
+}
+
+@media only screen and (max-width: 500px) {
+
+.recibo{
+	width: 99%;
+	font-size: 0.9rem;
+	margin: 0.2rem;
+}
+
+.recibo-titulo{
+	height: 1.1rem;
+	font-size: 1rem;
+}
+
+.recibo-periodo{
+	height: 2.5rem;
+	font-size: 0.8rem;
+}
+
+.recibo-periodo span{
+	margin-left: 25%;
+}
+
+.sp-periodo{
+	height: 0.8rem;
+	font-size: 0.65rem;
+}
+
+#sp-anti{
+	font-size: 0.8rem;
+	margin-right: 0.2rem;
+}
+
+#antig{
+	margin-right: 0.2rem;
+}
+
+#sp-porc{
+	font-size: 0.8rem;
+	margin-right: 0.2rem;
+}
+
+#autor{
+	font-size: 0.7rem;
+	margin: 0 50%;
+}
+
+.col-importes{
+	padding-right: 0.2rem;
+}
+
+.col-importes-totales{
+	padding-right: 0.2rem;
+}
+
+}

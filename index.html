@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<title>reciboSPF</title>
+	<link rel="stylesheet" type="text/CSS" href="estilo.css">
+	<link rel="stylesheet" type="text/css2" href="normalize.css">
+	<link href="https://fonts.googleapis.com/css2?family=Sen&display=swap" rel="stylesheet">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<script src="https://kit.fontawesome.com/211993ecc9.js" crossorigin="anonymous"></script>
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Sen&display=swap" rel="stylesheet">
+
+
+</head>
+<body>
+	<div class="recibo">
+		<div class="recibo-logo">
+			<img src="https://saccargentina.org/wp/wp-content/uploads/2020/03/spf_2_1-1200x675.jpg" jsaction="VQAsE" class="r48jcc pT0Scc iPVvYb" style="max-width: 1200px; height: 129px; margin: 0px; width: 280px;">
+		</div>
+		<div class="recibo-titulo">RECIBO DE SUELDO</div>
+		<div class="recibo-periodo">
+			<p class="sp-periodo">Haberes Resolucion 520/2025 aplicacion: desde junio/2025</p>
+			<span>periodo:</span>
+			<select id="aumento">
+				<option value="0625">JUNIO/25</option>
+				<option value="0725">JULIO/25</option>
+				<option value="0825">AGOSTO/25</option>
+				<option value="0925">SEPTIEMBRE/25</option>
+				<option value="1025">OCTUBRE/25</option>
+				<option value="1125">NOVIEMBRE/25</option>
+				<option value="1225">DICIEMBRE /25</option>
+				<option value="0126">ENERO /26</option>
+				<option value="0226">FEBRERO /26</option>
+				<option value="0326">MARZO /26</option>
+				<option value="0426">ABRIL /26</option>
+				<option value="0526">MAYO /26</option>
+			</select>
+		</div>
+		<div class="recibo-datos">
+			<div class="recibo-datos__condicion">
+				<span>condicion</span>
+				<select name="sel-condi"  id="condicion" required>
+					<option value="actividad">ACTIVIDAD</option>
+					<option value="retiro">RETIRO</option>
+					<!--<option value="pension">PENSION</option>-->
+				</select>	
+			</div>
+
+			<div class="recibo-datos__grado">
+				<span>grado</span>
+				<select name="sel-grado" id="grado">
+					<option value="10">INSPECTOR GENERAL</option>
+					<option value="11">PREFECTO</option>
+					<option value="12">SUBPREFECTO</option>
+					<option value="13">ALCAIDE MAYOR</option>
+					<option value="14">ALCAIDE</option>
+					<option value="15">SUBALCAIDE</option>
+					<option value="16">ADJUTOR PRINCIPAL</option>
+					<option value="17">ADJUTOR</option>
+					<option value="18">SUBADJUTOR</option>
+					<option value="30">AYUDANTE MAYOR</option>
+					<option value="31">AYUDANTE PRINCIPAL</option>
+					<option value="32">AYUDANTE DE PRIMERA</option>
+					<option value="33">AYUDANTE DE SEGUNDA</option>
+					<option value="34">AYUDANTE DE TERCERA</option>
+					<option value="35">AYUDANTE DE CUARTA</option>
+					<option value="36">AYUDANTE DE QUINTA</option>
+					<option value="33">SUBAYUDANTE</option>
+				</select>
+			</div>
+
+			<div class="recibo-datos__porcentajes">
+				<span id="sp-anti">antigüedad</span>
+				<input type="number" class="datos_porcentuales" id="antig" value="10" min="0" max="35" required>
+		
+				<span id="sp-porc">porcentaje</span>
+				<select id="porcentaje-retiro">
+					<option value=1>100%</option>
+				</select>
+				<!--<input type="text" class="datos_porcentuales" id="porcentaje_retiro" value="100%">-->
+				<!--Porcentaje de Pension <input type="text" name="porcentaje_pension">-->
+			</div>
+		</div>
+		<div class="recibo-haberes">
+			<div class="recibo-haberes__titulo">HABERES CON APORTE</div>
+				<table class="haberes">
+					<tr>
+						<td class="col-chks">
+							<input type="checkbox" class="chk-codigos" id="chk-haber-mensual" checked disabled>
+						</td>
+						<td class="col-conceptos">Haber Mensual</td>
+						<td class="col-importes" id="importe-haber-mensual">0,00</td>
+					</tr>
+					<tr>
+						<td class="col-chks">
+							<input type="checkbox" class="chk-codigos" id="chk-permanencia">
+						</td>
+						<td class="col-conceptos">Permanencia</td>
+						<td class="col-importes" id="importe-permanencia">0,00</td>
+					</tr>
+					<tr>
+						<td class="col-chks">
+							<input type="checkbox" class="chk-codigos" id="chk-sas" checked disabled>
+						</td>
+						<td class="col-conceptos">Suplemento Años de Servicios</td>
+						<td class="col-importes" id="importe-sas"></td>
+					</tr>
+					<tr>
+						<td class="col-chks">
+							<select name="bon-titulo" id="bon-titulo">
+								<option value="0" selected>no</option>
+								<option value="1">terc</option>
+								<option value="2">univ</option>
+							</select>
+						</td>
+						<td class="col-conceptos">Bonificacion por Titulo</td>
+						<td class="col-importes" id="importe-titulo"></td>
+					</tr>
+					<tr>
+						<td class="col-chks">
+							<input type="checkbox" class="chk-codigos" id="chk-sum-dto56">
+						</td>
+						<td class="col-conceptos">Suma Fija Decreto 56/2020</td>
+						<td class="col-importes" id="importe-dec56"></td>
+				</table>
+			<div class="recibo-haberes__titulo">HABERES SIN APORTE</div>
+				<table class="haberes">
+					<tr>
+						<td class="col-chks">
+							<select name="var-viv" id="var-viv">
+								<option value=0 selected>no</option>
+								<option value=1>s/cs</option>
+								<option value=2>c/cs</option>
+							</select>
+						</td>
+						<td class="col-conceptos">Variabilidad de Vivienda</td>
+						<td class="col-importes" id="importe-var-viv"></td>
+					</tr>
+					<tr>
+						<td class="col-chks">
+							<input type="checkbox" class="chk-codigos" id="chk-zona-sur">
+						</td>
+						<td class="col-conceptos">Zona Sur</td>
+						<td class="col-importes" id="importe-zona-sur"></td>
+					</tr>
+					<tr>
+						<td class="col-chks">
+							<input type="checkbox" class="chk-codigos" id="chk-fij-domicilio">
+						</td>
+						<td class="col-conceptos">Fijacion de Domicilio</td>
+						<td class="col-importes" id="importe-fij-domi"></td>
+					</tr>
+				</table>
+			<div class="recibo-haberes__titulo">DESCUENTOS</div>
+				<table class="haberes">
+					<tr>
+						<td class="col-chks">
+							<input type="checkbox" class="chk-codigos" id="aporte-jub"checked disabled>
+						</td>
+						<td class="col-conceptos" id="leyenda-ap-jub">Aporte Jubilatorio (10%)</td>
+						<td class="col-importes" id="importe-aporte-jub"></td>
+					</tr>
+					<tr>
+						<td class="col-chks">
+							<select name="os" id="ap-os">
+								<option value=0.75 selected>7.5%</option>
+								<option value=0.85>8.5%</option>
+								<option value=0.95>9.5%</option>
+							</select>
+						</td>
+						<td class="col-conceptos">Aporte Obra Social</td>
+						<td class="col-importes" id="importe-aporte-os"></td>
+					</tr>
+					<tr>
+						<td class="col-chks">
+							<input type="checkbox" class="chk-codigos" id="sub-fall"checked disabled>
+						</td>
+						<td class="col-conceptos">Subsidio por Fallecimiento</td>
+						<td class="col-importes" id="importe-sub-fall"></td>
+					</tr>
+					<tr>
+						<td class="col-chks">
+							<input type="checkbox" class="chk-codigos" id="seg-oblig"checked disabled>
+						</td>
+						<td class="col-conceptos">Seguro Obligatorio</td>
+						<td class="col-importes" id="importe-seg-oblig"></td>
+					</tr>
+					<tr>
+						<td class="col-chks">
+							<input type="checkbox" class="chk-codigos" id="casino">
+						</td>
+						<td class="col-conceptos">Casino</td>
+						<td class="col-importes" id="importe-casino"></td>
+					</tr>
+				</table>
+				<table class="fin-reci">
+					<tr>
+						<td class="reci-leyenda-fin" >SUELDO BRUTO</td>
+						<td class="col-importes-totales" id="total-bruto"></td>
+					</tr>
+					<tr>
+						<td class="reci-leyenda-fin">DESCUENTOS</td>
+						<td class="col-importes-totales" id="total-desc"></td>
+					</tr>
+					<tr>
+						<td class="reci-leyenda-fin">SUELDO NETO</td>
+						<td class="col-importes-totales" id="total-neto"></td>
+					</tr>
+				</table>
+				<span id="autor">gzurawski</span>
+			<div>
+		</div>
+	</div>
+	<script src="codigo.js"></script>
+</body>
+</html>
